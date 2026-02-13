@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    background:linear-gradient(to bottom, #87ceeb, #ffffff);
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#game-container{
+    width: 900px;
+    height: 550px;
+    background: #f1f1f1;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 0,0 , 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+#game-header{
+    background: #222;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+#game-header h1{
+    font-size: 22px;
+}
+
+#questionBox{
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+#game-area{
+    flex: 1;
+    position: relative;
+    background: linear-gradient(to top, #74b9ff, #dfe6e9);
+    overflow: hidden;
+}
+
+#player{
+    position: absolute;
+    width: 40px;
+    height: 60px;
+    background:#ff7675;
+    border-radius: 10px;
+    bottom: 70px;
+    left: 50px;
+    transition: left 0.2s;
+}
+
+.walk{
+    animation:walk 0.3s infinite alternate;
+}
+
+@keyframes walk {
+    from{transform: translateY(0);}
+    to{transform: translateY(-4px);}
+    
+}
+
+#platforms{
+    position:absolute;
+    bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 0 20px;
+}
+
+.platform{
+    width: 200px;
+    height: 50px;
+    background: #2d3436;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition:all 0.2s ease;
+    text-align: center;
+    padding: 5px;
+}
+
+.platform:hover{
+    background: #636e72;
+    transform: translateY(-5px);
+}
+
+.correct{
+    background: #00b894 !important;
+}
+
+.wrong{
+    background: #d63031 !important;
+}
+
+#game-footer{
+    background: #222;
+    color: #fff;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+.game-screen{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    text-align: center;
+}
+.game-screen button{
+    margin-top:15px;
+    padding:10px 18px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    background-color: black;
+    color: white;
+}
