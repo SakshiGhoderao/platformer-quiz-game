@@ -12,7 +12,7 @@ This game fetches real-time quiz questions from an external API and turns them i
  🔁 Restart on Win / Game Over
 
  Tech Stack
-    HTML5
-    CSS3
-    JavaScript (Vanilla JS)
-    Open Trivia Database API
+   - HTML5
+   - CSS3
+   - JavaScript (Vanilla JS)
+   - Open Trivia Database API
